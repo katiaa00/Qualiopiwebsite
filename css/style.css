@@ -157,3 +157,36 @@ a{color:inherit}
 .info ul{margin:0 0 .7rem;padding-left:1.2rem;color:var(--text-2)}
 .info li{margin-bottom:.3rem}
 .info a{color:#fff;text-decoration-color:var(--pink);text-underline-offset:4px}
+
+
+/* Méthode de calcul des indicateurs */
+.method-card {
+  grid-column: 1 / -1;
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 2.5rem;
+  align-items: start;
+  padding: 1.8rem 2.5rem;
+}
+
+.method-card h3 {
+  grid-column: 1 / -1;
+  margin-bottom: .8rem;
+  text-align: center;
+}
+
+.method-card p {
+  margin: 0;
+}
+
+/* Adaptation mobile */
+@media(max-width:600px) {
+  .method-card {
+    grid-template-columns: 1fr;
+    gap: .8rem;
+    padding: 1.5rem;
+  }
+}
